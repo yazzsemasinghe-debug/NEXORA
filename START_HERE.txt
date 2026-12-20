@@ -1,0 +1,21 @@
+NEXORA - START HERE
+
+1. Extract the NEXORA folder.
+2. Open the extracted NEXORA folder in VS Code.
+3. Recommended: install Python 3.12 for a predictable package setup.
+4. Open Terminal > New Terminal.
+5. Run these commands one at a time:
+
+py -3.12 -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+streamlit run app.py
+
+6. Open the local URL shown in the terminal (usually http://localhost:8501).
+
+If PowerShell blocks activation, run:
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Then run activation again.
+
+The sample dataset is synthetic demonstration data. Do not upload confidential company or personal data.

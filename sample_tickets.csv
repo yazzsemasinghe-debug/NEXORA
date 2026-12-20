@@ -1,0 +1,151 @@
+ticket_id,created_date,department,description,category,priority,status,resolution_hours,technician
+NX-1001,2026-01-03,Finance,"Unable to connect to office Wi-Fi; network shows no internet access",Network,High,Resolved,3.5,Amara
+NX-1002,2026-01-04,HR,"Laptop becomes very slow and freezes when several applications are open",Hardware,Medium,Resolved,6.0,Kavindu
+NX-1003,2026-01-05,Sales,"Cannot reset password; account login is locked after multiple attempts",Account Access,High,In Progress,,Nimali
+NX-1004,2026-01-06,Operations,"Printer is not responding and print jobs remain in the queue",Printer,Low,Resolved,2.0,Amara
+NX-1005,2026-01-07,Finance,"Outlook email application crashes when opening attachments",Software,Medium,Resolved,4.5,Kavindu
+NX-1006,2026-01-08,HR,"VPN connection fails when working remotely",Network,High,Resolved,5.0,Nimali
+NX-1007,2026-01-09,Sales,"Need access permission to the shared department folder",Account Access,Medium,Pending,,Amara
+NX-1008,2026-01-10,Operations,"Desktop computer does not power on after pressing the button",Hardware,Critical,In Progress,,Kavindu
+NX-1009,2026-01-11,Finance,"Excel application displays an error and closes unexpectedly",Software,Medium,Resolved,3.0,Nimali
+NX-1010,2026-01-12,HR,"Wireless network disconnects repeatedly during video meetings",Network,High,Resolved,2.5,Amara
+NX-1011,2026-01-13,Sales,"Forgotten password and unable to sign in to company account",Account Access,Medium,Resolved,1.0,Kavindu
+NX-1012,2026-01-14,Operations,"Office printer produces blank pages and paper jams",Printer,Medium,Resolved,3.0,Nimali
+NX-1013,2026-01-15,Finance,"Laptop battery drains quickly and device overheats",Hardware,High,Open,,Amara
+NX-1014,2026-01-16,HR,"Teams application will not launch after the latest update",Software,Low,Resolved,2.0,Kavindu
+NX-1015,2026-01-17,Sales,"No network connection after restarting the office router",Network,Critical,Resolved,1.5,Nimali
+NX-1016,2026-01-18,Operations,"User account is disabled and access to internal system is denied",Account Access,High,In Progress,,Amara
+NX-1017,2026-01-19,Finance,"Printer cannot be found by workstation on the office network",Printer,Low,Resolved,2.5,Kavindu
+NX-1018,2026-01-20,HR,"Browser crashes whenever the payroll web application is opened",Software,Medium,Resolved,4.0,Nimali
+NX-1019,2026-01-21,Sales,"Laptop screen flickers and external monitor is not detected",Hardware,High,Resolved,5.5,Amara
+NX-1020,2026-01-22,Operations,"Cannot access internet or internal shared drives",Network,Critical,Open,,Kavindu
+NX-1021,2026-02-01,Finance,"Password expired and account login is rejected",Account Access,Medium,Resolved,1.5,Nimali
+NX-1022,2026-02-02,HR,"Printer queue is stuck and documents are not printing",Printer,Low,Resolved,2.0,Amara
+NX-1023,2026-02-03,Sales,"Application installation fails with an error message",Software,Medium,Resolved,3.5,Kavindu
+NX-1024,2026-02-04,Operations,"Computer restarts randomly and becomes unresponsive",Hardware,High,In Progress,,Nimali
+NX-1025,2026-02-05,Finance,"Wi-Fi signal is weak and connection drops every few minutes",Network,Medium,Resolved,3.0,Amara
+NX-1026,2026-02-06,HR,"Employee cannot sign in because multi-factor authentication fails",Account Access,High,Resolved,2.0,Kavindu
+NX-1027,2026-02-07,Sales,"PDF reader freezes while opening large documents",Software,Low,Resolved,1.5,Nimali
+NX-1028,2026-02-08,Operations,"Printer displays offline even though it is switched on",Printer,Medium,Open,,Amara
+NX-1029,2026-02-09,Finance,"Desktop has a damaged keyboard and several keys do not work",Hardware,Low,Resolved,4.0,Kavindu
+NX-1030,2026-02-10,HR,"Remote access VPN reports authentication failure",Network,High,Resolved,3.5,Nimali
+NX-1031,2026-02-11,Sales,"Account is locked and password reset email never arrives",Account Access,High,Pending,,Amara
+NX-1032,2026-02-12,Operations,"Spreadsheet software crashes when saving a large file",Software,Medium,Resolved,4.5,Kavindu
+NX-1033,2026-02-13,Finance,"Printer toner warning appears and print quality is faded",Printer,Low,Resolved,2.5,Nimali
+NX-1034,2026-02-14,HR,"Laptop fan is loud and device temperature is unusually high",Hardware,Medium,Resolved,5.0,Amara
+NX-1035,2026-02-15,Sales,"Office network is down for one workstation",Network,High,Resolved,2.0,Kavindu
+NX-1036,2026-02-16,Operations,"Unable to access company portal due to account permission error",Account Access,Medium,Resolved,2.5,Nimali
+NX-1037,2026-02-17,Finance,"Email client does not sync new messages",Software,Medium,In Progress,,Amara
+NX-1038,2026-02-18,HR,"Printer pulls multiple sheets of paper at once",Printer,Low,Resolved,1.5,Kavindu
+NX-1039,2026-02-19,Sales,"Laptop will not charge even when power adapter is connected",Hardware,High,Resolved,3.5,Nimali
+NX-1040,2026-02-20,Operations,"Cannot connect to shared network drive",Network,Medium,Resolved,2.0,Amara
+NX-1041,2026-02-21,IT,"Unable to connect to the office Wi-Fi network after restarting the laptop",Network,High,Resolved,2.5,Kasun
+NX-1042,2026-02-22,Finance,"Internet connection keeps disconnecting during online banking operations",Network,High,In Progress,,Nimal
+NX-1043,2026-02-23,HR,"Cannot access shared network folders from the office computer",Network,Medium,Resolved,3.0,Tharushi
+NX-1044,2026-02-24,Operations,"Network connection is extremely slow across the department",Network,Medium,Open,,Kasun
+NX-1045,2026-02-25,IT,"VPN connection fails when working remotely",Network,High,Resolved,1.5,Nimal
+NX-1046,2026-02-26,Marketing,"Unable to access the company intranet website",Network,Medium,Resolved,2.0,Tharushi
+NX-1047,2026-02-27,Finance,"Computer displays limited connectivity when connected to Ethernet",Network,High,Pending,,Kasun
+NX-1048,2026-02-28,HR,"Wireless network is not appearing in the available Wi-Fi list",Network,Medium,Resolved,1.0,Nimal
+NX-1049,2026-03-01,Operations,"Employees are experiencing frequent network timeouts",Network,High,In Progress,,Tharushi
+NX-1050,2026-03-02,IT,"Cannot establish a secure VPN connection to the company server",Network,High,Resolved,2.0,Kasun
+NX-1051,2026-03-03,Marketing,"Internet access stopped working after network adapter update",Network,Medium,Resolved,3.5,Nimal
+NX-1052,2026-03-04,Finance,"Shared drive is unavailable from the finance department",Network,High,Open,,Tharushi
+NX-1053,2026-03-05,HR,"Laptop connects to Wi-Fi but cannot access websites",Network,Medium,Resolved,1.5,Kasun
+NX-1054,2026-03-06,Operations,"Network cable connection is not detecting the office network",Network,Medium,Resolved,1.0,Nimal
+NX-1055,2026-03-07,IT,"Remote desktop connection to the internal server keeps failing",Network,High,Pending,,Tharushi
+NX-1056,2026-03-08,Marketing,"Slow internet connection affects video meetings and file uploads",Network,Medium,Resolved,2.5,Kasun
+NX-1057,2026-03-09,Finance,"Unable to connect to the company VPN from home",Network,High,In Progress,,Nimal
+NX-1058,2026-03-10,HR,"Office network connection drops several times during the day",Network,High,Resolved,4.0,Tharushi
+NX-1059,2026-03-11,Operations,"Cannot reach the internal application server over the network",Network,High,Open,,Kasun
+NX-1060,2026-03-12,IT,"DNS error appears when accessing internal company websites",Network,Medium,Resolved,2.0,Nimal
+NX-1061,2026-03-13,Marketing,"Wireless connection is unstable in the meeting room",Network,Medium,Resolved,1.5,Tharushi
+NX-1062,2026-03-14,IT,"Desktop computer does not power on after pressing the power button",Hardware,High,Resolved,2.0,Kasun
+NX-1063,2026-03-15,Finance,"Laptop battery drains unusually quickly during normal use",Hardware,Medium,In Progress,,Nimal
+NX-1064,2026-03-16,HR,"External monitor displays a black screen when connected",Hardware,Medium,Resolved,1.5,Tharushi
+NX-1065,2026-03-17,Operations,"Computer makes unusual fan noise and becomes very hot",Hardware,High,Open,,Kasun
+NX-1066,2026-03-18,Marketing,"Keyboard keys are not responding correctly",Hardware,Low,Resolved,1.0,Nimal
+NX-1067,2026-03-19,IT,"Laptop screen flickers repeatedly during startup",Hardware,High,Resolved,3.0,Tharushi
+NX-1068,2026-03-20,Finance,"USB mouse is not detected by the workstation",Hardware,Low,Resolved,0.5,Kasun
+NX-1069,2026-03-21,HR,"Desktop computer restarts unexpectedly while working",Hardware,High,Pending,,Nimal
+NX-1070,2026-03-22,Operations,"Laptop charging port is loose and battery is not charging",Hardware,High,In Progress,,Tharushi
+NX-1071,2026-03-23,Marketing,"Webcam is not detected during online meetings",Hardware,Medium,Resolved,1.5,Kasun
+NX-1072,2026-03-24,IT,"Computer memory usage causes frequent system freezes",Hardware,High,Resolved,3.5,Nimal
+NX-1073,2026-03-25,Finance,"Laptop touchpad stopped responding after startup",Hardware,Medium,Open,,Tharushi
+NX-1074,2026-03-26,HR,"Desktop monitor shows distorted colors and horizontal lines",Hardware,Medium,Resolved,2.0,Kasun
+NX-1075,2026-03-27,Operations,"Computer fails to recognize an external USB storage device",Hardware,Low,Resolved,1.0,Nimal
+NX-1076,2026-03-28,Marketing,"Laptop overheats and shuts down during video editing",Hardware,High,In Progress,,Tharushi
+NX-1077,2026-03-29,IT,"Desktop power supply appears to have stopped working",Hardware,High,Resolved,4.0,Kasun
+NX-1078,2026-03-30,Finance,"Laptop speakers produce no sound even at maximum volume",Hardware,Low,Resolved,1.0,Nimal
+NX-1079,2026-03-31,HR,"Computer keyboard is typing incorrect characters",Hardware,Medium,Pending,,Tharushi
+NX-1080,2026-04-01,Operations,"Laptop webcam image is blurry and frequently disconnects",Hardware,Medium,Resolved,2.5,Kasun
+NX-1081,2026-04-02,Marketing,"Desktop computer has a damaged display connection port",Hardware,High,Open,,Nimal
+NX-1082,2026-04-03,IT,"Laptop fails to boot after a hardware upgrade",Hardware,High,Resolved,3.0,Tharushi
+NX-1083,2026-04-04,Finance,"Unable to sign in because the account password has expired",Account Access,Medium,Resolved,0.5,Kasun
+NX-1084,2026-04-05,HR,"Employee account is locked after multiple incorrect login attempts",Account Access,High,Resolved,1.0,Nimal
+NX-1085,2026-04-06,Operations,"New employee cannot access the company email account",Account Access,Medium,In Progress,,Tharushi
+NX-1086,2026-04-07,Marketing,"Access denied when opening the shared project folder",Account Access,Medium,Resolved,1.5,Kasun
+NX-1087,2026-04-08,Finance,"Two-factor authentication code is not being accepted",Account Access,High,Open,,Nimal
+NX-1088,2026-04-09,HR,"Unable to reset the password for the employee portal",Account Access,Medium,Resolved,1.0,Tharushi
+NX-1089,2026-04-10,IT,"Administrator account permissions are missing",Account Access,High,Pending,,Kasun
+NX-1090,2026-04-11,Operations,"User cannot log in to the company attendance system",Account Access,Medium,Resolved,2.0,Nimal
+NX-1091,2026-04-12,Marketing,"Email account reports an authentication failure",Account Access,High,Resolved,1.5,Tharushi
+NX-1092,2026-04-13,Finance,"Employee account has been disabled unexpectedly",Account Access,High,In Progress,,Kasun
+NX-1093,2026-04-14,HR,"Unable to access the HR management portal with valid credentials",Account Access,Medium,Resolved,2.5,Nimal
+NX-1094,2026-04-15,IT,"User does not have permission to install approved applications",Account Access,Medium,Open,,Tharushi
+NX-1095,2026-04-16,Operations,"Company email login fails after password change",Account Access,High,Resolved,1.0,Kasun
+NX-1096,2026-04-17,Marketing,"New staff member needs access to the shared marketing drive",Account Access,Low,Resolved,1.5,Nimal
+NX-1097,2026-04-18,Finance,"Multi-factor authentication device is no longer available",Account Access,High,Pending,,Tharushi
+NX-1098,2026-04-19,HR,"User account cannot access the employee self-service portal",Account Access,Medium,Resolved,2.0,Kasun
+NX-1099,2026-04-20,IT,"Permission denied when accessing the administrator dashboard",Account Access,High,In Progress,,Nimal
+NX-1100,2026-04-21,Operations,"Employee login credentials are not working on the company system",Account Access,Medium,Resolved,1.0,Tharushi
+NX-1101,2026-04-22,Marketing,"Account recovery email is not arriving in the inbox",Account Access,Medium,Open,,Kasun
+NX-1102,2026-04-23,Finance,"Unable to access the financial reporting system due to account restrictions",Account Access,High,Resolved,3.0,Nimal
+NX-1103,2026-04-24,HR,"User account requires permission to access payroll documents",Account Access,Medium,Resolved,1.5,Tharushi
+NX-1104,2026-04-25,IT,"Application crashes immediately after opening on Windows",Software,High,Resolved,2.0,Kasun
+NX-1105,2026-04-26,Finance,"Microsoft Excel freezes when opening large spreadsheets",Software,Medium,In Progress,,Nimal
+NX-1106,2026-04-27,HR,"Company email application is not synchronizing new messages",Software,Medium,Resolved,1.5,Tharushi
+NX-1107,2026-04-28,Operations,"Business management application displays an unexpected error",Software,High,Open,,Kasun
+NX-1108,2026-04-29,Marketing,"PDF documents cannot be opened using the default application",Software,Low,Resolved,1.0,Nimal
+NX-1109,2026-04-30,IT,"Software installation fails with an error message",Software,Medium,Resolved,2.5,Tharushi
+NX-1110,2026-05-01,Finance,"Accounting application stops responding during data entry",Software,High,Pending,,Kasun
+NX-1111,2026-05-02,HR,"Web browser closes unexpectedly when opening company websites",Software,Medium,Resolved,1.5,Nimal
+NX-1112,2026-05-03,Operations,"Desktop application cannot connect to its local database",Software,High,In Progress,,Tharushi
+NX-1113,2026-05-04,Marketing,"Presentation software displays a compatibility warning",Software,Low,Resolved,1.0,Kasun
+NX-1114,2026-05-05,IT,"Operating system update is stuck during installation",Software,High,Resolved,3.5,Nimal
+NX-1115,2026-05-06,Finance,"Spreadsheet formulas are not calculating automatically",Software,Medium,Open,,Tharushi
+NX-1116,2026-05-07,HR,"Antivirus software reports an update failure",Software,Medium,Resolved,2.0,Kasun
+NX-1117,2026-05-08,Operations,"Business application becomes unresponsive after login",Software,High,Resolved,2.5,Nimal
+NX-1118,2026-05-09,Marketing,"Image editing software fails to export completed projects",Software,Medium,Pending,,Tharushi
+NX-1119,2026-05-10,IT,"Required software package is missing after system update",Software,Medium,Resolved,1.5,Kasun
+NX-1120,2026-05-11,Finance,"Accounting software displays a license activation error",Software,High,In Progress,,Nimal
+NX-1121,2026-05-12,HR,"Document editing application crashes when saving files",Software,Medium,Resolved,2.0,Tharushi
+NX-1122,2026-05-13,Operations,"Application update failed and the previous version will not launch",Software,High,Open,,Kasun
+NX-1123,2026-05-14,IT,"Printer is showing offline even though it is powered on",Printer,Medium,Resolved,1.0,Nimal
+NX-1124,2026-05-15,Finance,"Office printer produces blank pages when printing documents",Printer,High,In Progress,,Tharushi
+NX-1125,2026-05-16,HR,"Printer paper is repeatedly getting jammed inside the machine",Printer,Medium,Resolved,1.5,Kasun
+NX-1126,2026-05-17,Operations,"Network printer is not appearing on available devices",Printer,High,Open,,Nimal
+NX-1127,2026-05-18,Marketing,"Printer produces faded text and unclear images",Printer,Medium,Resolved,2.0,Tharushi
+NX-1128,2026-05-19,IT,"Unable to install the printer driver on a new workstation",Printer,Medium,Resolved,1.5,Kasun
+NX-1129,2026-05-20,Finance,"Printer queue is stuck and documents are not printing",Printer,High,Pending,,Nimal
+NX-1130,2026-05-21,HR,"Printer displays a low toner warning after cartridge replacement",Printer,Low,Resolved,1.0,Tharushi
+NX-1131,2026-05-22,Operations,"Shared office printer is not responding to print commands",Printer,High,Resolved,2.5,Kasun
+NX-1132,2026-05-23,Marketing,"Printed documents have incorrect page alignment",Printer,Low,Resolved,1.0,Nimal
+NX-1133,2026-05-24,IT,"Printer driver installation fails on Windows computer",Printer,Medium,In Progress,,Tharushi
+NX-1134,2026-05-25,Finance,"Printer cannot connect to the office wireless network",Printer,High,Open,,Kasun
+NX-1135,2026-05-26,HR,"Printer displays a paper tray error despite having paper loaded",Printer,Medium,Resolved,1.5,Nimal
+NX-1136,2026-05-27,Operations,"Printer takes several minutes to process each document",Printer,Low,Resolved,2.0,Tharushi
+NX-1137,2026-05-28,Marketing,"Color printer is only producing black and white output",Printer,Medium,Pending,,Kasun
+NX-1138,2026-05-29,IT,"Printer is not detected after connecting through a USB cable",Printer,Medium,Resolved,1.0,Nimal
+NX-1139,2026-05-30,Finance,"Printer reports a cartridge error and refuses to print",Printer,High,In Progress,,Tharushi
+NX-1140,2026-05-31,HR,"Scanned documents are not being sent to the employee email address",Printer,Medium,Resolved,2.5,Kasun
+NX-1141,2026-06-01,Operations,"Printer produces paper with repeated lines and marks",Printer,Medium,Resolved,1.5,Nimal
+NX-1142,2026-06-02,Marketing,"Unable to print multiple pages from the design application",Printer,Low,Open,,Tharushi
+NX-1143,2026-06-03,IT,"Printer displays a maintenance required message",Printer,High,Resolved,3.0,Kasun
+NX-1144,2026-06-04,Finance,"Duplex printing is not working on the department printer",Printer,Medium,Resolved,1.0,Nimal
+NX-1145,2026-06-05,HR,"Printer continues printing old documents from the queue",Printer,Medium,Pending,,Tharushi
+NX-1146,2026-06-06,Operations,"Printer output is too light despite installing a new toner cartridge",Printer,Medium,Resolved,2.0,Kasun
+NX-1147,2026-06-07,Marketing,"Unable to connect to the shared printer from the office laptop",Printer,High,In Progress,,Nimal
+NX-1148,2026-06-08,IT,"Printer status shows an unknown device error",Printer,Medium,Resolved,1.5,Tharushi
+NX-1149,2026-06-09,Finance,"Printer stops halfway through printing long financial reports",Printer,High,Open,,Kasun
+NX-1150,2026-06-10,HR,"Printer scanner function is not responding to scan requests",Printer,Medium,Resolved,2.0,Nimal
